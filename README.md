@@ -5,10 +5,12 @@ I was tasked to create a simple program that could achieve the following:
 - Dynamically alter the UI of the program based on the response received (when a returning byte indicates a different button should be highlight, it will hightlight that button instead)
 
 ## Tech Stack
-
 Framework: Tauri
+
 Frontend: Typescript
+
 Backend: Rust
+
 Tools: Tokio
 
 ## Purpose
